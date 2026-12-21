@@ -102,8 +102,10 @@ std::pair<Dataset, Dataset> train_test_split(const Dataset& dataset, Real test_s
   auto subset = [&](const std::vector<Index>& rows) {
     Dataset d;
     d.X = take_rows(dataset.X, rows);
-    d.y = take_values(dataset.y, rows);
-    d.y_class = take_labels(dataset.y_class, rows);
+    // A dataset carries either a numeric target, class ids, or both; only
+    // slice the vectors that exist.
+    if (!dataset.y.empty()) d.y = take_values(dataset.y, rows);
+    if (!dataset.y_class.empty()) d.y_class = take_labels(dataset.y_class, rows);
     d.classes = dataset.classes;
     d.feature_names = dataset.feature_names;
     d.target_name = dataset.target_name;

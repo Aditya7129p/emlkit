@@ -234,3 +234,25 @@ EML_TEST(train_test_split_sizes) {
   const Split s = train_test_indices(100, 0.25, true, 1);
   EML_CHECK(s.test.size() == 25 && s.train.size() == 75);
 }
+
+EML_TEST(train_test_split_regression_dataset) {
+  Dataset d;
+  d.X = Mat(20, 2, Real(1));
+  d.y = Vec(20, Real(2));
+  const auto [a, b] = train_test_split(d, 0.25, true, 0);
+  EML_CHECK(a.X.rows() == 15 && b.X.rows() == 5);
+  EML_CHECK(a.y.size() == 15 && b.y.size() == 5);
+  EML_CHECK(a.y_class.empty() && b.y_class.empty());
+}
+
+EML_TEST(train_test_split_classification_dataset) {
+  Dataset d;
+  d.X = Mat(20, 2, Real(1));
+  d.y = Vec(20, Real(0));
+  d.y_class = Labels(20, 1);
+  d.classes = {"a", "b"};
+  const auto [a, b] = train_test_split(d, 0.5, true, 0);
+  EML_CHECK(a.X.rows() == 10 && b.X.rows() == 10);
+  EML_CHECK(a.y_class.size() == 10 && b.y_class.size() == 10);
+  EML_CHECK(a.classes.size() == 2);
+}

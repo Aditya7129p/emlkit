@@ -1,4 +1,4 @@
-// Classification on synthetic blobs with a random forest, including a
+// Classification on synthetic blobs (no data files needed) with a random forest, including a
 // train/test split and feature importances.
 #include <cmath>
 #include <iostream>

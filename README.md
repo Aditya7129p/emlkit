@@ -39,6 +39,7 @@ Full documentation lives in [`docs/`](docs/README.md):
 
 - [Quickstart](docs/quickstart.md) - build, tests, CLI, first C++ and Python program
 - [Estimator reference](docs/estimators.md) - every model, parameter and example
+- [Real-data examples](docs/examples.md) - runnable programs on bundled datasets
 - [CLI reference](docs/cli.md) - all `eml` subcommands
 - [Python bindings](docs/python.md) - ctypes API and scikit-learn compatibility
 - [Architecture](docs/architecture.md) - layering, data flow, threading, serialization

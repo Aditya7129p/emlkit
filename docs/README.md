@@ -42,6 +42,7 @@ priorities: performance, modularity and future expandability.
 | [quickstart.md](quickstart.md) | Build options, tests, CLI, a C++ program with CMake, Python setup |
 | [architecture.md](architecture.md) | Directory layout, layering, conventions, memory/threading models, serialization, extension points |
 | [estimators.md](estimators.md) | Every model: class, registry id, defaults, C++ and CLI examples |
+| [examples.md](examples.md) | Real-data example programs: datasets, expected output, CLI walkthrough |
 | [data.md](data.md) | DataFrame, CSV/Parquet, DataEncoder, binary datasets, splits, missing values, encoders |
 | [cli.md](cli.md) | Every subcommand with options, output format and runnable examples |
 | [python.md](python.md) | ctypes bindings, Model API, sklearn compatibility, limitations |

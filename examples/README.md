@@ -1,4 +1,4 @@
-# Easy Mlearning examples
+# EML Kit examples
 
 Runnable programs on synthetic and real data. The full walkthrough (datasets,
 expected output, CLI equivalents) is in [../docs/examples.md](../docs/examples.md).

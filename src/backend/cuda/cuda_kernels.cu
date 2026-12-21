@@ -1,4 +1,4 @@
-// CUDA kernels for the Easy Mlearning CUDA backend.
+// CUDA kernels for the EML Kit CUDA backend.
 //
 // Compiled by nvcc only when EML_ENABLE_CUDA is ON. The host-side backend
 // (src/backend/cuda/cuda_backend.cpp) manages devices and device memory and

@@ -1,4 +1,4 @@
-# Easy Mlearning vs scikit-learn (multi-thread)
+# EML Kit vs scikit-learn (multi-thread)
 
 Same datasets, same train/test split, default-ish hyperparameters.
 

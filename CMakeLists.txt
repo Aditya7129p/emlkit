@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(EasyMlearning VERSION 0.1.0 LANGUAGES CXX)
+project(EMLKit VERSION 0.1.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -60,7 +60,7 @@ if(EML_ENABLE_CUDA)
   set_target_properties(eml PROPERTIES
     CUDA_STANDARD 17
     CUDA_STANDARD_REQUIRED ON)
-  message(STATUS "EasyMlearning: CUDA backend enabled (${EML_CUDA_SOURCES})")
+  message(STATUS "EMLKit: CUDA backend enabled (${EML_CUDA_SOURCES})")
 endif()
 
 if(EML_ENABLE_OPENCL)
@@ -75,7 +75,7 @@ if(EML_USE_OPENMP)
   if(OpenMP_CXX_FOUND)
     target_link_libraries(eml PUBLIC OpenMP::OpenMP_CXX)
     set(EML_CONFIG_NEEDS_OPENMP ON)
-    message(STATUS "EasyMlearning: OpenMP enabled")
+    message(STATUS "EMLKit: OpenMP enabled")
   endif()
 endif()
 

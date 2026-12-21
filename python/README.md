@@ -1,4 +1,4 @@
-# Easy Mlearning Python bindings
+# EML Kit Python bindings
 
 Thin `ctypes` wrapper over the C API (`libeml_c`). Only `numpy` is required;
 `eml.sklearn_compat` additionally integrates with scikit-learn

@@ -1,6 +1,6 @@
 #pragma once
 
-// Easy Mlearning - umbrella header.
+// EML Kit - umbrella header.
 //
 // Include this to get the whole library, or include individual headers from
 // include/eml/... for faster builds.

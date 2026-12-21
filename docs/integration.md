@@ -1,4 +1,4 @@
-# Integrating Easy Mlearning into your software
+# Integrating EML Kit into your software
 
 Five supported ways to use the library, from tightest to loosest coupling:
 
@@ -40,7 +40,7 @@ int main() {
 }
 ```
 
-Alternatives without installing: `add_subdirectory(easy-mlearning)` or
+Alternatives without installing: `add_subdirectory(emlkit)` or
 `FetchContent` (both create the same `eml::eml` target). Ask CMake for the
 installed package with `-DCMAKE_PREFIX_PATH=/your/prefix`.
 

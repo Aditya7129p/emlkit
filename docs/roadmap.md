@@ -1,6 +1,6 @@
 # Roadmap
 
-Easy Mlearning currently covers the full classical supervised/unsupervised
+EML Kit currently covers the full classical supervised/unsupervised
 toolkit on CPU with a deployment path, Python bindings and a small autograd
 engine. This page separates what works today from what is planned; planned
 items have no timeline and no API commitment yet.

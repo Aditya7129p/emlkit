@@ -5,7 +5,7 @@
 namespace eml {
 namespace {
 
-constexpr const char* kModelMagic = "EasyMlearning model";
+constexpr const char* kModelMagic = "EMLKit model";
 constexpr int kModelFormatVersion = 1;
 
 }  // namespace
@@ -27,7 +27,7 @@ void SavedModel::save(const std::string& path) const {
 
 SavedModel SavedModel::load(const std::string& path) {
   BinaryReader reader(path);
-  if (reader.string() != kModelMagic) throw ValueError("not an EasyMlearning model file: " + path);
+  if (reader.string() != kModelMagic) throw ValueError("not an EMLKit model file: " + path);
   const int version = reader.scalar<int>();
   if (version != kModelFormatVersion)
     throw ValueError("unsupported model file version " + std::to_string(version));

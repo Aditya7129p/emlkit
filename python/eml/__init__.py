@@ -1,4 +1,4 @@
-"""Easy Mlearning Python bindings.
+"""EML Kit Python bindings.
 
 Thin ctypes wrapper over the C API (libeml_c). Requires only numpy; the
 optional eml.sklearn_compat module additionally interoperates with
@@ -135,7 +135,7 @@ def version() -> str:
 
 
 class Model:
-    """A supervised Easy Mlearning estimator (classifier or regressor)."""
+    """A supervised EML Kit estimator (classifier or regressor)."""
 
     def __init__(self, name: str, **params):
         self._name = name

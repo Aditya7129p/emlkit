@@ -3,9 +3,9 @@ requires = ["setuptools>=64"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "easy-mlearning"
+name = "emlkit"
 version = "0.1.0"
-description = "Python bindings for Easy Mlearning, a fast C++ machine learning library"
+description = "Python bindings for EML Kit, a fast C++ machine learning library"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = ["numpy>=1.22"]

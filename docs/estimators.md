@@ -1,6 +1,6 @@
 # Estimator reference
 
-This page documents every estimator shipped with Easy Mlearning: the class, its
+This page documents every estimator shipped with EML Kit: the class, its
 registry id (the name accepted by the CLI, pipelines and model files), the main
 hyperparameters with defaults, and a minimal usage example.
 

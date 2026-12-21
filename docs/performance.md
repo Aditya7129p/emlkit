@@ -1,6 +1,6 @@
 # Performance
 
-Easy Mlearning is built for speed on commodity CPUs: aligned dense storage, a
+EML Kit is built for speed on commodity CPUs: aligned dense storage, a
 packed GEMM microkernel, runtime SIMD dispatch, histogram-based trees and
 multithreading. This page explains how to measure it, what the current numbers
 are, and where the library is still slower than scikit-learn.
@@ -161,7 +161,7 @@ cache, and everything else is in the single-digit MB range. The peak includes
 the CSV loader's temporary allocations, which explains why even tiny models
 show ~6.5 MB peaks.
 
-## Easy Mlearning vs scikit-learn
+## EML Kit vs scikit-learn
 
 
 
@@ -202,7 +202,7 @@ under `benchmark_results/`.
 ### Results
 
 Medians over 3 repetitions on the Intel Core Ultra 5 225H (14 cores, AVX2+FMA).
-Speedup = sklearn fit time / Easy Mlearning fit time (above 1 means C++ is
+Speedup = sklearn fit time / EML Kit fit time (above 1 means C++ is
 faster). Scores are identical across thread modes (same split, deterministic
 models). The full table with raw per-run observations lives in
 [sklearn_comparison.md](sklearn_comparison.md).
@@ -239,7 +239,7 @@ What the numbers say:
 - **Accuracy is at parity.** Every classification difference is within
   holdout noise (|Δ|/SE < 2 in the raw reports); no systematic gap is
   detectable on these datasets.
-- **Easy Mlearning wins most training paths**, often by a wide margin:
+- **EML Kit wins most training paths**, often by a wide margin:
   gradient boosting 4-10x, random forest 1.2-14x, logistic regression 2-7x,
   ridge up to 4.3x, decision trees 1.5-3x, SVC 1.3-1.8x in most modes.
 - **Remaining losses**: MLP classification on 100 features (0.21-0.24x) and

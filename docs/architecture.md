@@ -1,6 +1,6 @@
 # Architecture
 
-Easy Mlearning (`eml`) is a from-scratch, dependency-free C++20 machine learning
+EML Kit (`eml`) is a from-scratch, dependency-free C++20 machine learning
 library: estimators live in `include/eml`, their implementations in `src`, and
 the performance-critical kernels funnel through a small execution-backend
 interface. This page describes how the pieces fit together and where to extend
@@ -9,7 +9,7 @@ them.
 ## Directory layout
 
 ```
-EasyMlearning/
+EMLKit/
 ├── include/eml/            public headers (the whole API)
 │   ├── core/               Matrix, aligned memory, RNG, SIMD dispatch, threads, stats, types
 │   ├── backend/            Backend interface + cpu/, cuda/, opencl/
@@ -238,7 +238,7 @@ or corruption).
 | Artifact | Contents |
 |---|---|
 | Estimator state (`model.save(writer)`) | hyperparameters then fitted state via `write_all`/`read_all` |
-| `SavedModel` (`.eml`, CLI) | magic string `EasyMlearning model`, version, estimator id, task (`classification`/`regression`), `DataEncoder`, estimator state |
+| `SavedModel` (`.eml`, CLI) | magic string `EMLKit model`, version, estimator id, task (`classification`/`regression`), `DataEncoder`, estimator state |
 | C API estimator file | magic string `EML_ESTIMATOR`, version, estimator id, estimator state (no table encoding) |
 | Dataset binary (`save_dataset`) | `X`, `y`, `y_class`, class names, feature names, target name |
 

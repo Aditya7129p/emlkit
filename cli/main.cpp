@@ -1,4 +1,4 @@
-// Easy Mlearning command line interface.
+// EML Kit command line interface.
 //
 //   eml list-models
 //   eml backends
@@ -204,7 +204,7 @@ void print_profile(const Configurable& model, const Dataset& data, double fit_se
 // --- commands ---------------------------------------------------------------
 
 std::string help_text() {
-  return R"(Easy Mlearning - fast C++ machine learning
+  return R"(EML Kit - fast C++ machine learning
 
 usage: eml <command> [options]
 

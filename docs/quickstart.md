@@ -132,7 +132,7 @@ Full reference: [cli.md](cli.md).
 
 ## A C++ program from scratch
 
-Create a project directory next to your Easy Mlearning checkout:
+Create a project directory next to your EML Kit checkout:
 
 ```
 my_app/

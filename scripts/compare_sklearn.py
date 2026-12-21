@@ -268,13 +268,13 @@ def main():
                        f"{float(e.get('mem_mb', 0)):.1f} | {r['mem_mb']:.1f} | "
                        f"{float(e['model_kb']):.1f} | {r['model_kb']:.1f} |")
     print("=" * 128)
-    print("speedup > 1 means Easy Mlearning was faster")
+    print("speedup > 1 means EML Kit was faster")
     if comparable:
         print(f"accuracy: {noisy}/{comparable} model/dataset pairs differ by less than 2 standard "
               "errors (i.e. within holdout noise)")
 
     with open(os.path.join(out_dir, f"compare_report_{mode}.md"), "w") as f:
-        f.write(f"# Easy Mlearning vs scikit-learn ({mode}-thread)\n\n")
+        f.write(f"# EML Kit vs scikit-learn ({mode}-thread)\n\n")
         f.write("Same datasets, same train/test split, default-ish hyperparameters.\n\n")
         f.write("**Method**\n\n")
         f.write("- Datasets: `scripts/generate_datasets.py` (sklearn `make_classification` /\n")

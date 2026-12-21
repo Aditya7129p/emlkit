@@ -1,6 +1,6 @@
 # Data handling
 
-Easy Mlearning keeps tabular data as text until it is explicitly encoded:
+EML Kit keeps tabular data as text until it is explicitly encoded:
 
 ```
 CSV / TSV / Parquet  ->  DataFrame (strings)  ->  DataEncoder  ->  Dataset (Mat + labels)

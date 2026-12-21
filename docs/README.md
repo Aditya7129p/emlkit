@@ -1,6 +1,6 @@
-# Easy Mlearning documentation
+# EML Kit documentation
 
-Easy Mlearning (`eml`) is a from-scratch, dependency-free C++20 machine learning
+EML Kit (`eml`) is a from-scratch, dependency-free C++20 machine learning
 library with a scikit-learn-style API, a pluggable execution backend (CPU by
 default, with CUDA/OpenCL extension points), a command line tool, Python
 bindings and a deployment-oriented model format. It is built around three
@@ -52,7 +52,7 @@ priorities: performance, modularity and future expandability.
 | [testing.md](testing.md) | GoogleTest vs built-in, writing tests, sanitizers, Python tests, ctest |
 | [contributing.md](contributing.md) | Conventions, estimator checklist, adding estimators/transformers/backends |
 | [roadmap.md](roadmap.md) | Current coverage and planned work (GPU kernels, distributed, incremental, quantization, ...) |
-| [sklearn_comparison.md](sklearn_comparison.md) | Latest Easy Mlearning vs scikit-learn benchmark table |
+| [sklearn_comparison.md](sklearn_comparison.md) | Latest EML Kit vs scikit-learn benchmark table |
 
 ## Five-minute quickstart
 

@@ -1,4 +1,4 @@
-"""scikit-learn compatible wrappers around the Easy Mlearning C API.
+"""scikit-learn compatible wrappers around the EML Kit C API.
 
     from eml.sklearn_compat import EmlClassifier
     from sklearn.model_selection import GridSearchCV
@@ -53,7 +53,7 @@ class _EmlEstimator(BaseEstimator):
 
 
 class EmlClassifier(_EmlEstimator, ClassifierMixin):
-    """scikit-learn compatible classifier backed by Easy Mlearning."""
+    """scikit-learn compatible classifier backed by EML Kit."""
 
     _default_model = "random_forest_classifier"
 
@@ -71,7 +71,7 @@ class EmlClassifier(_EmlEstimator, ClassifierMixin):
 
 
 class EmlRegressor(_EmlEstimator, RegressorMixin):
-    """scikit-learn compatible regressor backed by Easy Mlearning."""
+    """scikit-learn compatible regressor backed by EML Kit."""
 
     _default_model = "random_forest_regressor"
 

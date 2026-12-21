@@ -23,7 +23,7 @@ using Real = double;
 /// Integer class label.
 using Label = int;
 
-/// Base exception type for all Easy Mlearning errors.
+/// Base exception type for all EML Kit errors.
 class Error : public std::runtime_error {
 public:
   using std::runtime_error::runtime_error;

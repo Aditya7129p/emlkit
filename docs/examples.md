@@ -44,6 +44,7 @@ are relative), or pass a CSV path explicitly:
 | `eml_example_pipeline_workflow` | `pipeline_workflow.cpp` | CSV -> split -> scaler+PCA+logistic pipeline -> CV |
 | `eml_example_regression_boosting` | `regression_boosting.cpp` | gradient boosting vs linear regression |
 | `eml_example_tensor_xor` | `tensor_xor.cpp` | autograd tensor, layers, SGD optimizer |
+| `eml_example_http_inference_server` | `http_inference_server.cpp` | serve a `.eml` model over HTTP (see [integration.md](integration.md)) |
 | `eml_example_compare_sklearn` | `compare_sklearn.cpp` | the C++ side of the scikit-learn comparison harness |
 
 There is also a pure CLI walkthrough: [`examples/real_data_cli.sh`](../examples/real_data_cli.sh).

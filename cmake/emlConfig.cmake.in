@@ -1,0 +1,16 @@
+@PACKAGE_INIT@
+
+include(CMakeFindDependencyMacro)
+find_dependency(Threads)
+if(@EML_CONFIG_NEEDS_OPENMP@)
+  find_dependency(OpenMP)
+endif()
+if(@EML_CONFIG_NEEDS_CUDA@)
+  find_dependency(CUDAToolkit)
+endif()
+if(@EML_CONFIG_NEEDS_OPENCL@)
+  find_dependency(OpenCL)
+endif()
+
+include("${CMAKE_CURRENT_LIST_DIR}/emlTargets.cmake")
+check_required_components(eml)

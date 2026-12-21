@@ -45,6 +45,7 @@ priorities: performance, modularity and future expandability.
 | [examples.md](examples.md) | Real-data example programs: datasets, expected output, CLI walkthrough |
 | [data.md](data.md) | DataFrame, CSV/Parquet, DataEncoder, binary datasets, splits, missing values, encoders |
 | [cli.md](cli.md) | Every subcommand with options, output format and runnable examples |
+| [integration.md](integration.md) | Using it from C++ apps, web services, Docker, Python and other languages |
 | [python.md](python.md) | ctypes bindings, Model API, sklearn compatibility, limitations |
 | [tensors.md](tensors.md) | Autograd Tensor, ops, layers, losses, optimizers, XOR example, devices |
 | [performance.md](performance.md) | Benchmarking, measured numbers, tuning, profiling, sklearn comparison |

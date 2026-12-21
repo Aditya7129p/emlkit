@@ -41,6 +41,7 @@ Full documentation lives in [`docs/`](docs/README.md):
 - [Estimator reference](docs/estimators.md) - every model, parameter and example
 - [Real-data examples](docs/examples.md) - runnable programs on bundled datasets
 - [CLI reference](docs/cli.md) - all `eml` subcommands
+- [Integration guide](docs/integration.md) - embed it in apps, websites, Docker or other languages
 - [Python bindings](docs/python.md) - ctypes API and scikit-learn compatibility
 - [Architecture](docs/architecture.md) - layering, data flow, threading, serialization
 - [Performance](docs/performance.md) - benchmarks, tuning and the sklearn comparison

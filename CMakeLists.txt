@@ -53,6 +53,7 @@ if(EML_ENABLE_CUDA)
   find_package(CUDAToolkit REQUIRED)
   target_compile_definitions(eml PUBLIC EML_ENABLE_CUDA)
   target_link_libraries(eml PUBLIC CUDA::cudart)
+  set(EML_CONFIG_NEEDS_CUDA ON)
   file(GLOB EML_CUDA_SOURCES CONFIGURE_DEPENDS
     "${CMAKE_CURRENT_SOURCE_DIR}/src/backend/cuda/*.cu")
   target_sources(eml PRIVATE ${EML_CUDA_SOURCES})
@@ -66,12 +67,14 @@ if(EML_ENABLE_OPENCL)
   find_package(OpenCL REQUIRED)
   target_compile_definitions(eml PUBLIC EML_ENABLE_OPENCL)
   target_link_libraries(eml PUBLIC OpenCL::OpenCL)
+  set(EML_CONFIG_NEEDS_OPENCL ON)
 endif()
 
 if(EML_USE_OPENMP)
   find_package(OpenMP QUIET)
   if(OpenMP_CXX_FOUND)
     target_link_libraries(eml PUBLIC OpenMP::OpenMP_CXX)
+    set(EML_CONFIG_NEEDS_OPENMP ON)
     message(STATUS "EasyMlearning: OpenMP enabled")
   endif()
 endif()
@@ -163,8 +166,44 @@ if(EML_BUILD_EXAMPLES)
   endforeach()
 endif()
 
-install(TARGETS eml
-  ARCHIVE DESTINATION lib
-  LIBRARY DESTINATION lib
-  RUNTIME DESTINATION bin)
-install(DIRECTORY include/ DESTINATION include)
+# --- installable CMake package (find_package(eml CONFIG)) --------------------
+include(GNUInstallDirs)
+include(CMakePackageConfigHelpers)
+
+set(EML_INSTALL_TARGETS eml)
+if(TARGET eml_c)
+  list(APPEND EML_INSTALL_TARGETS eml_c)
+endif()
+
+install(TARGETS ${EML_INSTALL_TARGETS}
+  EXPORT emlTargets
+  ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR}
+  LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
+  RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
+  INCLUDES DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
+
+install(DIRECTORY include/ DESTINATION ${CMAKE_INSTALL_INCLUDEDIR})
+
+if(TARGET eml_cli)
+  install(TARGETS eml_cli RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
+endif()
+
+install(EXPORT emlTargets
+  FILE emlTargets.cmake
+  NAMESPACE eml::
+  DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/eml)
+
+configure_package_config_file(
+  ${CMAKE_CURRENT_SOURCE_DIR}/cmake/emlConfig.cmake.in
+  ${CMAKE_CURRENT_BINARY_DIR}/emlConfig.cmake
+  INSTALL_DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/eml)
+
+write_basic_package_version_file(
+  ${CMAKE_CURRENT_BINARY_DIR}/emlConfigVersion.cmake
+  VERSION ${PROJECT_VERSION}
+  COMPATIBILITY SameMajorVersion)
+
+install(FILES
+  ${CMAKE_CURRENT_BINARY_DIR}/emlConfig.cmake
+  ${CMAKE_CURRENT_BINARY_DIR}/emlConfigVersion.cmake
+  DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/eml)

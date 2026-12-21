@@ -13,6 +13,7 @@ cmake --build build
 ./build/eml_example_real_cancer      # feature selection
 ./build/eml_example_blobs_forest     # random forest on synthetic data
 ./build/eml_example_tensor_xor       # autograd / neural network
+./build/eml_example_http_inference_server --model iris.eml --port 8000   # serve a model
 examples/real_data_cli.sh           # the CLI workflow on iris
 ```
 

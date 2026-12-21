@@ -1,0 +1,11 @@
+build*/
+*.o
+*.a
+*.so
+compile_commands.json
+*.eml
+compare_data/
+compare_*.csv
+compare_report.md
+__pycache__/
+benchmark_results/data/

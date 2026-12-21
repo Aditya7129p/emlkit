@@ -1,0 +1,15 @@
+dataset,model,peak_rss_mb,rss_after_fit_mb,rss_after_predict_mb,model_kb
+blobs_clf,logistic_regression,6.89062,0.519531,0,0.333008
+blobs_clf,decision_tree_classifier,6.54688,0.214844,0,23.8828
+blobs_clf,random_forest_classifier,13.7109,7.23438,0.0546875,2355.98
+blobs_clf,gradient_boosting_classifier,8.47656,2.03516,0,239.887
+blobs_clf,kneighbors_classifier,59.7305,0.183594,15.625,206.349
+blobs_clf,svc,21.6172,11.7891,0,244.031
+blobs_clf,mlp_classifier,10.4258,4.00781,0,13.4961
+regression,linear_regression,8.35156,0.125,0.09375,0.180664
+regression,ridge,8.07422,0.25,0,0.188477
+regression,random_forest_regressor,26.9375,19.3203,0,13058
+regression,gradient_boosting_regressor,8.0625,0.472656,0,88.3516
+regression,kneighbors_regressor,75.7891,0.367188,2.83203,393.821
+regression,svr,52.2969,0.695312,0,393.871
+regression,mlp_regressor,10.6172,3.00781,0,19.7109

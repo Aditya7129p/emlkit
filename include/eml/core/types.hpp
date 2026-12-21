@@ -1,7 +1,9 @@
 #pragma once
 
+#include <cmath>
 #include <cstddef>
 #include <cstdint>
+#include <limits>
 #include <stdexcept>
 #include <string>
 
@@ -53,14 +55,14 @@ public:
   using Error::Error;
 };
 
-constexpr Real kNaN = __builtin_nan("");
+constexpr Real kNaN = std::numeric_limits<Real>::quiet_NaN();
 
 inline bool is_finite(Real v) {
-  return __builtin_isfinite(v);
+  return std::isfinite(v);
 }
 
 inline bool is_nan(Real v) {
-  return __builtin_isnan(v);
+  return std::isnan(v);
 }
 
 }  // namespace eml

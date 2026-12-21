@@ -336,3 +336,7 @@ steps: a caching allocator and persistent buffers for the CUDA backend, distribu
 incremental/online learning (`partial_fit`), per-layer quantization, sparse matrix support, more
 estimators (manifold learning, topic models, calibration, stacking/voting), and ONNX export for
 the inference runtime.
+
+## License
+
+MIT - see [LICENSE](LICENSE).
